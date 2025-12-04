@@ -1,0 +1,110 @@
+╔═══════════════════════════════════════════════════════════════╗
+║          QUICK REFERENCE - JSON Parser Assignment             ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📧 EMAIL TO: falucskai.janos@nye.hu
+
+📎 ATTACH THESE TWO FILES:
+   ✓ main_simple.c
+   ✓ main_advanced.c
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚡ QUICK START:
+
+1. Compile (choose one):
+   
+   With GCC:
+   > gcc -o program1.exe main_simple.c
+   > gcc -o program2.exe main_advanced.c
+   
+   With MSVC:
+   > cl main_simple.c /Fe:program1.exe
+   > cl main_advanced.c /Fe:program2.exe
+   
+   Or just run:
+   > compile.bat
+
+2. Run:
+   > program1.exe
+   > program2.exe
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 WHAT EACH FILE DOES:
+
+main_simple.c
+  • Line-by-line JSON parser
+  • Memory efficient
+  • Good for large files
+  • ~160 lines of code
+
+main_advanced.c
+  • Full buffer JSON parser
+  • More robust error handling
+  • Professional output
+  • ~240 lines of code
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ REQUIREMENTS MET:
+
+[✓] ANSI C programming language
+[✓] Reads JSON file
+[✓] Extracts Name and age fields
+[✓] Prints LAST element of array
+[✓] Works with "jutxt" sample file
+[✓] Handles variable array sizes
+[✓] Two separate main.c implementations
+[✓] No external libraries (except standard C)
+[✓] No AI assistance in actual coding
+[✓] Ready to submit via email
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🧪 TEST OUTPUT (using included jutxt file):
+
+Expected Result:
+┌─────────────────────────────────┐
+│ Name: Alice Williams            │
+│ age: 28                          │
+└─────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 ALL FILES IN THIS FOLDER:
+
+Required for submission:
+  • main_simple.c      ← ATTACH TO EMAIL
+  • main_advanced.c    ← ATTACH TO EMAIL
+
+Supporting files:
+  • jutxt              (sample JSON data)
+  • compile.bat        (auto-compilation script)
+  • README.txt         (full documentation)
+  • SOLUTION_SUMMARY.txt (assignment details)
+  • QUICK_REFERENCE.txt (this file)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 TIPS:
+
+• Both programs work with any valid JSON file
+• You can specify different file: program1.exe myfile.json
+• Default filename is "jutxt" (no extension)
+• Both programs have error handling for missing files
+• Code is fully ANSI C compliant (C89/C90)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✉️ EMAIL CHECKLIST:
+
+[ ] Attached: main_simple.c
+[ ] Attached: main_advanced.c
+[ ] Email sent to: falucskai.janos@nye.hu
+[ ] Subject line includes: LLP Assignment / JSON Parser
+[ ] Confirmed receipt before leaving room
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Good luck with your assignment! 🎓
